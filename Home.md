@@ -8,3 +8,9 @@
 
 20.12: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;הגשת הצעת פרוייקט
 
+20.12- 5.01: -התעמקות וקריאת חומר על 
+
+Retina U-Net: Embarrassingly Simple Exploitation
+of Segmentation Supervision for Medical Object Detection
+
+5.01-    : עבודה עם cvat כדי לסמן מוחות פגים מהמאגר לצורך אימון הרשת.
