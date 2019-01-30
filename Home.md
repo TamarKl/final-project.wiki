@@ -38,3 +38,5 @@ of Segmentation Supervision for Medical Object Detection
 
 5.01- 13.01    : עבודה עם cvat כדי לסמן מוחות פגים מהמאגר לצורך אימון הרשת.
 עבודה לצורך המרת הספרייה לעבודה על windows.
+
+13.01- 30.01   : נסיונות שונים להתקנת CVAT על מכונת LINUX.
