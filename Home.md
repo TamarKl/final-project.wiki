@@ -48,3 +48,5 @@ of Segmentation Supervision for Medical Object Detection
 התעמקות בקוד המממש את רשת הניורונים כדי להתחיל לאמן את הרשת.
 
 6.02 : ישיבה עם אסף (פרטים ב- ISSUE )
+
+6.02- 12.02 : הורדה של SLICER 3D וסימון של מוחות ע"י הכלי.
