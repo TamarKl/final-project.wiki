@@ -52,3 +52,5 @@ of Segmentation Supervision for Medical Object Detection
 6.02- 12.02 : הורדה של SLICER 3D וסימון של מוחות ע"י הכלי.
 
 12.02- 16.02: נסיונות להשתמש בכלי סגמנטציה נוסף- vol brain.
+
+16.02- 1.03: הכנה של LINUX SETUP - כולל התקנת כל החבילות הנדרשות ל MEDICAL DETECTION TOOLKIT
